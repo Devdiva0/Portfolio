@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Project Case Study – Devangi Yadav</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="project-page">
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Scroll Progress -->
+  <div id="progress" role="progressbar" aria-hidden="true"></div>
+
+  <!-- Theme Toggle -->
+  <button id="theme-btn" aria-label="Toggle colour scheme">
+    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="5" />
+      <line x1="12" y1="1" x2="12" y2="3" />
+      <line x1="12" y1="21" x2="12" y2="23" />
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+      <line x1="1" y1="12" x2="3" y2="12" />
+      <line x1="21" y1="12" x2="23" y2="12" />
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+    </svg>
+    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+    </svg>
+  </button>
+
+  <!-- Top Navigation -->
+  <header class="proj-topbar">
+    <a href="index.html#top" class="proj-back">← Back to Portfolio</a>
+    <span class="proj-num-badge" id="proj-num">01</span>
+  </header>
+
+  <!-- Project Hero -->
+  <main class="proj-main">
+    <section class="proj-hero in">
+      <div class="proj-hero-grid">
+        <div>
+          <p class="proj-eyebrow" id="proj-meta"></p>
+          <h1 class="proj-title" id="proj-title">Loading…</h1>
+          <p class="proj-subtitle" id="proj-subtitle"></p>
+
+          <div class="proj-tools" id="proj-tools"></div>
+
+          <div class="proj-cta-row">
+            <a class="btn" id="proj-proto" href="#" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+              <span>View Prototype</span>
+            </a>
+            <a class="btn alt" id="proj-figma" href="#" target="_blank" rel="noopener">
+              <span>Open Figma File</span>
+            </a>
+          </div>
+        </div>
+        <div class="proj-photo-frame tilt-3d" aria-hidden="true">
+          <img id="proj-image" src="" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Metrics -->
+    <section class="proj-stats-sec in">
+      <div class="proj-stats-grid" id="proj-stats"></div>
+    </section>
+
+    <!-- Case Study Content -->
+    <section class="proj-body-sec in" id="proj-sections"></section>
+
+    <!-- Next / Prev Navigation -->
+    <nav class="proj-pager in" aria-label="Other projects">
+      <a class="pager-link" id="proj-prev" href="#">← Previous Project</a>
+      <a class="pager-link" id="proj-next" href="#">Next Project →</a>
+    </nav>
+  </main>
+
+  <script src="projects-data.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var root = document.documentElement;
+      var body = document.body;
+
+      // Theme
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+      } catch (_) { }
+      document.getElementById('theme-btn').addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (_) { }
+      });
+
+      // Scroll progress
+      var bar = document.getElementById('progress');
+      window.addEventListener('scroll', function () {
+        var top = root.scrollTop || body.scrollTop;
+        var h = root.scrollHeight - root.clientHeight;
+        bar.style.width = (h > 0 ? (top / h) * 100 : 0).toFixed(1) + '%';
+      }, { passive: true });
+
+      // Custom cursor
+      if (!matchMedia('(hover: none)').matches) {
+        var dot = document.getElementById('cursor-dot');
+        var ring = document.getElementById('cursor-ring');
+        var mx = 0, my = 0, rx = 0, ry = 0;
+        document.addEventListener('mousemove', function (e) {
+          mx = e.clientX; my = e.clientY;
+          dot.style.left = mx + 'px'; dot.style.top = my + 'px';
+        });
+        (function loop() {
+          rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+          ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+          requestAnimationFrame(loop);
+        })();
+        document.addEventListener('mouseover', function (e) {
+          if (e.target.closest('a, button')) body.classList.add('cur-hover');
+        });
+        document.addEventListener('mouseout', function (e) {
+          if (e.target.closest('a, button')) body.classList.remove('cur-hover');
+        });
+      }
+
+      // Load project from URL ?id=...
+      var params = new URLSearchParams(window.location.search);
+      var id = params.get('id') || 'homebase';
+      var data = window.PORTFOLIO_PROJECTS || {};
+      var keys = Object.keys(data);
+      var p = data[id] || data[keys[0]];
+      var idx = keys.indexOf(p.id);
+
+      document.title = p.title + ' – Devangi Yadav Portfolio';
+      document.getElementById('proj-num').textContent = 'PROJECT ' + p.num + ' / 0' + keys.length;
+      document.getElementById('proj-meta').textContent = p.role + ' · ' + p.year;
+      document.getElementById('proj-title').textContent = p.title;
+      document.getElementById('proj-subtitle').textContent = p.subtitle;
+      document.getElementById('proj-proto').href = p.prototypeUrl;
+      document.getElementById('proj-figma').href = p.figmaUrl;
+      var imgEl = document.getElementById('proj-image');
+      if (imgEl && p.image) {
+        imgEl.src = p.image;
+        imgEl.alt = p.title + ' UI preview';
+      }
+
+      var toolsEl = document.getElementById('proj-tools');
+      p.tools.forEach(function (t) {
+        var s = document.createElement('span');
+        s.className = 'tag';
+        s.textContent = t;
+        toolsEl.appendChild(s);
+      });
+
+      var statsEl = document.getElementById('proj-stats');
+      p.stats.forEach(function (st) {
+        var box = document.createElement('div');
+        box.className = 'proj-stat-card';
+        box.innerHTML = '<div class="proj-stat-val">' + st.value + '</div><div class="proj-stat-lbl">' + st.label + '</div>';
+        statsEl.appendChild(box);
+      });
+
+      var secEl = document.getElementById('proj-sections');
+      p.sections.forEach(function (sec) {
+        var row = document.createElement('div');
+        row.className = 'row';
+        var b = document.createElement('b');
+        b.textContent = sec.heading;
+        row.appendChild(b);
+
+        if (sec.body) {
+          var para = document.createElement('p');
+          para.textContent = sec.body;
+          row.appendChild(para);
+        } else if (sec.list) {
+          var ul = document.createElement('ul');
+          sec.list.forEach(function (item) {
+            var li = document.createElement('li');
+            li.textContent = item;
+            ul.appendChild(li);
+          });
+          row.appendChild(ul);
+        }
+        secEl.appendChild(row);
+      });
+
+      // Prev / Next links
+      var prevKey = keys[(idx - 1 + keys.length) % keys.length];
+      var nextKey = keys[(idx + 1) % keys.length];
+      var prevEl = document.getElementById('proj-prev');
+      var nextEl = document.getElementById('proj-next');
+      prevEl.href = 'project.html?id=' + prevKey;
+      prevEl.textContent = '← ' + data[prevKey].title;
+      nextEl.href = 'project.html?id=' + nextKey;
+      nextEl.textContent = data[nextKey].title + ' →';
+    })();
+  </script>
+</body>
+
+</html>

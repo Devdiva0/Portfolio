@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description"
+    content="Devangi Yadav – UI/UX Designer & Computer Science student. Portfolio of UX research, Figma design, and mobile app projects.">
+  <title>Devangi Yadav – UI/UX Portfolio 2026</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ── LOADER ──────────────────────────────────────────────── -->
+  <div id="loader" aria-hidden="true">
+    <span class="loader-word">DY</span>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- ── CUSTOM CURSOR ──────────────────────────────────────── -->
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ── SCROLL PROGRESS ───────────────────────────────────── -->
+  <div id="progress" role="progressbar" aria-hidden="true"></div>
+
+  <!-- ── SECTION NAV DOTS ──────────────────────────────────── -->
+  <nav id="section-nav" aria-label="Section navigation">
+    <a class="snav-dot" href="#top" data-label="Cover" aria-label="Go to Cover"></a>
+    <a class="snav-dot" href="#contents" data-label="Contents" aria-label="Go to Contents"></a>
+    <a class="snav-dot" href="#about" data-label="About" aria-label="Go to About"></a>
+    <a class="snav-dot" href="#education" data-label="Education" aria-label="Go to Education"></a>
+    <a class="snav-dot" href="#skills" data-label="Skills" aria-label="Go to Skills"></a>
+    <a class="snav-dot" href="#homebase" data-label="Homebase" aria-label="Go to Homebase"></a>
+    <a class="snav-dot" href="#confirmtkt" data-label="ConfirmTkt" aria-label="Go to ConfirmTkt"></a>
+    <a class="snav-dot" href="#stillhere" data-label="StillHere" aria-label="Go to StillHere"></a>
+    <a class="snav-dot" href="#hushh" data-label="Hushh Wallet" aria-label="Go to Hushh Wallet"></a>
+    <a class="snav-dot" href="#contact" data-label="Contact" aria-label="Go to Contact"></a>
+  </nav>
+
+  <!-- ── THEME TOGGLE ──────────────────────────────────────── -->
+  <button id="theme-btn" aria-label="Toggle colour scheme">
+    <!-- Sun (shown in dark mode) -->
+    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="5" />
+      <line x1="12" y1="1" x2="12" y2="3" />
+      <line x1="12" y1="21" x2="12" y2="23" />
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+      <line x1="1" y1="12" x2="3" y2="12" />
+      <line x1="21" y1="12" x2="23" y2="12" />
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+    </svg>
+    <!-- Moon (shown in light mode) -->
+    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+    </svg>
+  </button>
+
+  <!-- ════════════════════ COVER ════════════════════ -->
+  <section class="cover" id="top">
+    <div class="cover-grid" aria-hidden="true"></div>
+
+    <!-- Top Swiss bar -->
+    <div class="cover-topbar">
+      <span class="cover-welcome">WELCOME<br>TO MY</span>
+      <span class="cover-cross" aria-hidden="true">+</span>
+      <span class="cover-cross" aria-hidden="true">+</span>
+      <span class="cover-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="18" cy="18" r="10" />
+          <circle cx="18" cy="18" r="3" fill="currentColor" />
+          <path d="M18 2v6M18 28v6M2 18h6M28 18h6" />
+        </svg>
+      </span>
+    </div>
+
+    <!-- Center Hero: Red Pillar + Layered Solid/Outline PORTFOLIO -->
+    <div class="cover-hero-wrap">
+      <span class="tri tri-l" aria-hidden="true">▶</span>
+      <div class="cover-hero">
+        <h1 class="hero-back">Portfolio</h1>
+        <div class="hero-outline" aria-hidden="true">Portfolio</div>
+      </div>
+      <span class="tri tri-r" aria-hidden="true">◀</span>
+    </div>
+
+    <!-- Sub-row under PORTFOLIO -->
+    <div class="cover-meta-row">
+      <span>DEVANGI YADAV</span>
+      <span class="cover-cross" aria-hidden="true">+</span>
+      <span class="typewriter" id="typewriter" aria-label="UI/UX DESIGNER"></span>
+      <span class="cover-cross" aria-hidden="true">+</span>
+      <span class="year">2026</span>
+    </div>
+
+    <!-- Rotating Fan / Wheel of Project Cards + ME Photo Card -->
+    <div class="card-wheel-stage" id="card-wheel" aria-label="Featured projects showcase">
+      <div class="wheel-track">
+
+        <!-- 1. Homebase -->
+        <a class="wheel-card card-photo" href="project.html?id=homebase" aria-label="Open Homebase case study">
+          <img src="assets/homebase.png" alt="Homebase UI Preview">
+          <div class="card-foot">
+            <span class="card-num">01</span>
+            <span class="card-name">Homebase</span>
+          </div>
+        </a>
+
+        <!-- 2. ConfirmTkt -->
+        <a class="wheel-card card-photo" href="project.html?id=confirmtkt"
+          aria-label="Open ConfirmTkt Redesign case study">
+          <img src="assets/confirmtkt.jpg" alt="ConfirmTkt UI Preview">
+          <div class="card-foot">
+            <span class="card-num">02</span>
+            <span class="card-name">ConfirmTkt</span>
+          </div>
+        </a>
+
+        <!-- 3. ME (Center Portrait Card) -->
+        <a class="wheel-card card-me" href="#about" aria-label="About Devangi Yadav">
+          <img src="assets/photo.jpg" alt="Devangi Yadav">
+          <span class="me-tag">DY · 26</span>
+          <div class="card-foot">
+            <span class="card-num">ME</span>
+            <span class="card-name">Devangi</span>
+          </div>
+        </a>
+
+        <!-- 4. StillHere -->
+        <a class="wheel-card card-photo" href="project.html?id=stillhere" aria-label="Open StillHere case study">
+          <img src="assets/stillhere-signin.jpg" alt="StillHere UI Preview">
+          <div class="card-foot">
+            <span class="card-num">03</span>
+            <span class="card-name">StillHere</span>
+          </div>
+        </a>
+
+        <!-- 5. Hushh Wallet -->
+        <a class="wheel-card card-photo" href="project.html?id=hushh" aria-label="Open Hushh Wallet case study">
+          <img src="assets/hushh.png" alt="Hushh Wallet UI Preview">
+          <div class="card-foot">
+            <span class="card-num">04</span>
+            <span class="card-name">Hushh Wallet</span>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Manual wheel spin controls -->
+      <button class="wheel-spin prev" id="wheel-prev" aria-label="Spin wheel left">‹</button>
+      <button class="wheel-spin next" id="wheel-next" aria-label="Spin wheel right">›</button>
+
+      <!-- Bottom Dial Ring ("▲ ME") -->
+      <div class="wheel-dial" aria-hidden="true">
+        <span class="dial-arrow">▲</span>
+        <span class="dial-label">ME</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ KINETIC MARQUEE ════════════════════ -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span>UI/UX DESIGN</span><i>✦</i>
+      <span class="outline">FIGMA PROTOTYPING</span><i>✦</i>
+      <span>USER RESEARCH</span><i>✦</i>
+      <span class="outline">DESIGN SYSTEMS</span><i>✦</i>
+      <span>WCAG ACCESSIBILITY</span><i>✦</i>
+      <span class="outline">INTERACTION DESIGN</span><i>✦</i>
+      <span>UI/UX DESIGN</span><i>✦</i>
+      <span class="outline">FIGMA PROTOTYPING</span><i>✦</i>
+      <span>USER RESEARCH</span><i>✦</i>
+      <span class="outline">DESIGN SYSTEMS</span><i>✦</i>
+      <span>WCAG ACCESSIBILITY</span><i>✦</i>
+      <span class="outline">INTERACTION DESIGN</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ════════════════════ CONTENTS ════════════════ -->
+  <section id="contents">
+    <div class="split">
+      <h2>Table of<br>contents</h2>
+      <ol class="toc">
+        <li><a href="#about">About me</a></li>
+        <li><a href="#education">Education &amp; training</a></li>
+        <li><a href="#skills">Skills &amp; expertise</a></li>
+        <li><a href="#homebase">Project: Homebase</a></li>
+        <li><a href="#confirmtkt">Project: ConfirmTkt redesign</a></li>
+        <li><a href="#stillhere">Project: StillHere</a></li>
+        <li><a href="#hushh">Project: Hushh Wallet</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ════════════════════ ABOUT ═══════════════════ -->
+  <section id="about">
+    <div class="split">
+      <div>
+        <h2>Hello!<br>I'm Devangi.</h2>
+        <p style="margin-top:1.4rem">
+          I'm a UI/UX designer and Computer Science &amp; Engineering student
+          at Lovely Professional University, Punjab.
+        </p>
+        <p>
+          I research a problem, shape the flow, and build screens in Figma
+          that an engineer can implement. Because I also code in Kotlin and
+          Python, I think about states, data and handoff while I design.
+        </p>
+        <p>My goal is to design products that are genuinely useful — not just visually polished.</p>
+      </div>
+      <div class="about-img-wrap">
+        <img src="assets/photo.jpg" alt="Devangi Yadav" class="about-photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ EDUCATION ═══════════════ -->
+  <section id="education">
+    <h2>Education<br>&amp; training</h2>
+    <ul class="tl">
+      <li>
+        <b>Aug 2023 –<br>Present</b>
+        <div>
+          <strong>B.Tech – Computer Science &amp; Engineering</strong><br>
+          Lovely Professional University, Phagwara, Punjab<br>
+          <span style="color:var(--mute);font-size:.92rem">CGPA 7.47</span>
+        </div>
+      </li>
+      <li>
+        <b>Jul 2025</b>
+        <div>
+          <strong>Android Developer Pro</strong><br>
+          Kotlin · XML · MVVM · Supabase · MPAndroidChart
+        </div>
+      </li>
+      <li>
+        <b>2025</b>
+        <div>
+          <a class="cert" href="https://drive.google.com/file/d/14BRr75EiKS92u-B2DDrYDliErMxuWJLX/view" target="_blank"
+            rel="noopener">☁ Cloud Computing – NPTEL ↗</a>
+          <a class="cert" href="https://drive.google.com/file/d/1l5QCLK1rUwQexZ_XSmO6uyUbmGEi0SeQ/view" target="_blank"
+            rel="noopener">🤖 Prompt Engineering – Infosys Springboard ↗</a>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ════════════════════ SKILLS ══════════════════ -->
+  <section id="skills">
+    <h2>Skills &amp;<br>expertise</h2>
+    <dl class="skills-grid">
+      <div class="skill-card" style="--d:.05s">
+        <dt>UX Design</dt>
+        <dd>User research · Personas · Journey mapping · Information architecture · Wireframing · Prototyping ·
+          Usability testing · Accessibility</dd>
+      </div>
+      <div class="skill-card" style="--d:.18s">
+        <dt>UI Design</dt>
+        <dd>Typography · Color · Layout · Visual hierarchy · Auto layout · Components · Design systems · Responsive
+          design</dd>
+      </div>
+      <div class="skill-card" style="--d:.31s">
+        <dt>Tools</dt>
+        <dd>
+          <div class="tag-list">
+            <span class="tag">Figma</span>
+            <span class="tag">FigJam</span>
+            <span class="tag">Miro</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+          </div>
+        </dd>
+      </div>
+      <div class="skill-card" style="--d:.44s">
+        <dt>Development</dt>
+        <dd>
+          <div class="tag-list">
+            <span class="tag">Kotlin</span>
+            <span class="tag">Python</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">XML</span>
+            <span class="tag">MVVM</span>
+          </div>
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ════════════════════ HOMEBASE ════════════════ -->
+  <section id="homebase">
+    <div class="proj-layout">
+      <div class="proj-info">
+        <h3>01 — Homebase</h3>
+        <p class="meta">
+          <span>Mobile App for Students Living Away from Home</span>
+          <span>UX Research &amp; UI Design</span>
+          <span>2026</span>
+          <span>Figma · UX Research · Prototyping · WCAG</span>
+        </p>
+        <div class="row">
+          <b>Research</b>
+          <p>
+            Surveyed <span class="stat" data-count="30">30</span> students:
+            <strong>80%</strong> reported homesickness, <strong>63%</strong> felt it most at night,
+            and <strong>83%</strong> preferred optional, low-pressure interaction.
+            Used these findings to define the problem and 6 "How Might We" questions.
+          </p>
+        </div>
+        <div class="row">
+          <b>Process</b>
+          <ul>
+            <li>Generated 24 ideas, benchmarked 6 existing products (Bumble BFF, Meetup, Discord, Wysa, etc.), and
+              selected the final concept from 3 candidates via a weighted decision matrix (85 vs. 79 and 65).</li>
+            <li>Designed the information architecture (4 tabs + persistent "Reach out"), 3 user flows, 3 personas, and 4
+              scenarios — featuring time-aware check-ins, small interest pods (max 6), and a message preview-and-undo
+              safeguard.</li>
+            <li>Built a Figma design system (color tokens, Nunito/Inter type scale, 8-pt grid, 48px touch targets) and
+              verified WCAG AA contrast on all text/background pairs, up to 13.7:1.</li>
+          </ul>
+        </div>
+        <div class="row">
+          <b>Outcome</b>
+          <p>
+            Delivered wireframes, mid-fidelity and high-fidelity screens, and a connected Figma prototype of
+            <span class="stat" data-count="6">6</span> screens.
+          </p>
+        </div>
+        <div>
+          <a class="btn"
+            href="https://www.figma.com/proto/fzrETsUt9Z5Hvldj0j6yTB/FocusFlow-%E2%80%94-Student-Productivity-UX-Case-Study?node-id=19-1383&t=UmIG7OhUYyjbKZT5-0&scaling=min-zoom&content-scaling=fixed&page-id=14%3A2&starting-point-node-id=19%3A1383"
+            target="_blank" rel="noopener" aria-label="View Homebase prototype">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            <span>View prototype</span>
+          </a>
+          <a class="btn alt"
+            href="https://www.figma.com/design/fzrETsUt9Z5Hvldj0j6yTB/FocusFlow-%E2%80%94-Student-Productivity-UX-Case-Study?node-id=14-2&t=UmIG7OhUYyjbKZT5-1"
+            target="_blank" rel="noopener" aria-label="Open Homebase Figma file">
+            <span>Figma file</span>
+          </a>
+        </div>
+      </div>
+      <a class="proj-photo-frame tilt-3d" href="project.html?id=homebase" aria-label="Open Homebase full case study">
+        <img src="assets/homebase.png" alt="Homebase Mobile App UI">
+        <span class="frame-badge">Case Study ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════ CONFIRMTKT ══════════════ -->
+  <section id="confirmtkt">
+    <div class="proj-layout">
+      <div class="proj-info">
+        <h3>02 — ConfirmTkt Redesign</h3>
+        <p class="meta">
+          <span>Train Booking App Redesign</span>
+          <span>UX Research &amp; UI Design</span>
+          <span>2026</span>
+          <span>UI/UX Design · Figma · Prototyping</span>
+        </p>
+        <div class="row">
+          <b>Audit</b>
+          <p>Conducted a UX audit of the existing ConfirmTkt app, identifying usability friction in fare selection,
+            optional insurance prompts, and passenger information entry.</p>
+        </div>
+        <div class="row">
+          <b>Process</b>
+          <ul>
+            <li>Redesigned the train booking journey across <span class="stat" data-count="5">5</span> key screens:
+              Home, Search Results, Passenger Details, Payment, and Booking Confirmation.</li>
+            <li>Designed an end-to-end booking flow with interactive navigation, payment breakdown, processing state,
+              and waitlist-aware booking confirmation.</li>
+          </ul>
+        </div>
+        <div class="row">
+          <b>Outcome</b>
+          <p>Built and tested an interactive prototype, validating the complete user journey through browser-based
+            testing and fixing navigation and UI inconsistencies.</p>
+        </div>
+        <div>
+          <a class="btn"
+            href="https://www.figma.com/proto/FdEwNmQg8jhDZTLWfkc7bg/Projects?node-id=427-1297&t=UmIG7OhUYyjbKZT5-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=427%3A1297"
+            target="_blank" rel="noopener" aria-label="View ConfirmTkt prototype">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            <span>View prototype</span>
+          </a>
+          <a class="btn alt"
+            href="https://www.figma.com/design/FdEwNmQg8jhDZTLWfkc7bg/Projects?node-id=0-1&t=UmIG7OhUYyjbKZT5-1"
+            target="_blank" rel="noopener" aria-label="Open ConfirmTkt Figma file">
+            <span>Figma file</span>
+          </a>
+        </div>
+      </div>
+      <a class="proj-photo-frame tilt-3d" href="project.html?id=confirmtkt"
+        aria-label="Open ConfirmTkt full case study">
+        <img src="assets/confirmtkt.jpg" alt="ConfirmTkt Redesign UI">
+        <span class="frame-badge">Case Study ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════ STILLHERE ═══════════════ -->
+  <section id="stillhere">
+    <div class="proj-layout">
+      <div class="proj-info">
+        <h3>03 — StillHere</h3>
+        <p class="meta">
+          <span>Privacy-Conscious Social Connection Platform</span>
+          <span>UI/UX &amp; Full-Stack</span>
+          <span>2026</span>
+          <span>React.js · Node.js · MongoDB · Socket.io · Figma</span>
+        </p>
+        <div class="row">
+          <b>Problem</b>
+          <p>People struggle to put emotions into words and often feel isolated — existing online support communities
+            don't solve that well.</p>
+        </div>
+        <div class="row">
+          <b>Process</b>
+          <ul>
+            <li>Engineered StillHere, a privacy-conscious social connection platform designed to encourage authentic
+              emotional expression and meaningful interactions without the pressure of likes, followers, or public
+              engagement metrics.</li>
+            <li>Developed a responsive, component-based frontend using React.js, JavaScript, HTML5, and CSS3, featuring
+              dynamic emotion-based feeds, intuitive navigation, and anonymous/soft-ID interaction.</li>
+            <li>Designed virtual conversation tables supporting small-group discussions, with flexible participation and
+              listen-only modes to accommodate different levels of social engagement.</li>
+            <li>Integrated a Node.js backend, MongoDB database, and socket-based communication architecture to support
+              application data management and real-time interaction.</li>
+          </ul>
+        </div>
+        <div class="row">
+          <b>Outcome</b>
+          <p>Prioritized privacy-conscious product design through reduced identity exposure and a validation-free
+            interaction model, differentiating the platform from conventional engagement-driven social networks.</p>
+        </div>
+        <div>
+          <a class="btn"
+            href="https://www.figma.com/proto/FdEwNmQg8jhDZTLWfkc7bg/Projects?node-id=372-1925&p=f&t=UmIG7OhUYyjbKZT5-0&scaling=scale-down&content-scaling=fixed&page-id=299%3A822&starting-point-node-id=372%3A1925"
+            target="_blank" rel="noopener" aria-label="View StillHere prototype">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            <span>View prototype</span>
+          </a>
+          <a class="btn alt"
+            href="https://www.figma.com/design/FdEwNmQg8jhDZTLWfkc7bg/Projects?node-id=299-822&t=UmIG7OhUYyjbKZT5-1"
+            target="_blank" rel="noopener" aria-label="Open StillHere Figma file">
+            <span>Figma file</span>
+          </a>
+        </div>
+      </div>
+      <a class="proj-photo-frame tilt-3d" href="project.html?id=stillhere" aria-label="Open StillHere full case study">
+        <img src="assets/stillhere-signin.jpg" alt="StillHere Platform UI">
+        <span class="frame-badge">Case Study ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════ HUSHH WALLET ════════════ -->
+  <section id="hushh">
+    <div class="proj-layout">
+      <div class="proj-info">
+        <h3>04 — Hushh Wallet</h3>
+        <p class="meta">
+          <span>Privacy-Centric Digital Wallet UI/UX Design</span>
+          <span>UI/UX Design</span>
+          <span>Figma · Wireframing · Prototyping · Interaction Design</span>
+        </p>
+        <div class="row">
+          <b>Focus</b>
+          <p>Designed a privacy-focused wallet experience in Figma, emphasizing user control, transparent information
+            sharing, and simplified privacy management.</p>
+        </div>
+        <div class="row">
+          <b>Process</b>
+          <ul>
+            <li>Developed a <span class="stat" data-count="3">3</span>-tier privacy framework — Basic, Standard, and
+              Detailed — to provide users with different levels of control over their information visibility and sharing
+              preferences.</li>
+            <li>Translated privacy requirements into intuitive interface concepts, focusing on clear navigation,
+              accessible controls, and reduced user complexity.</li>
+          </ul>
+        </div>
+        <div class="row">
+          <b>Outcome</b>
+          <p>Created structured UI layouts and interactive design concepts to communicate privacy settings and improve
+            the overall user experience.</p>
+        </div>
+        <div>
+          <a class="btn"
+            href="https://www.figma.com/proto/FdEwNmQg8jhDZTLWfkc7bg/Projects?node-id=100-293&p=f&t=UmIG7OhUYyjbKZT5-0&scaling=scale-down&content-scaling=fixed&page-id=93%3A293&starting-point-node-id=100%3A293&show-proto-sidebar=1"
+            target="_blank" rel="noopener" aria-label="View Hushh Wallet prototype">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            <span>View prototype</span>
+          </a>
+          <a class="btn alt"
+            href="https://www.figma.com/design/FdEwNmQg8jhDZTLWfkc7bg/Projects?node-id=93-293&t=UmIG7OhUYyjbKZT5-1"
+            target="_blank" rel="noopener" aria-label="Open Hushh Wallet Figma file">
+            <span>Figma file</span>
+          </a>
+        </div>
+      </div>
+      <a class="proj-photo-frame tilt-3d" href="project.html?id=hushh" aria-label="Open Hushh Wallet full case study">
+        <img src="assets/hushh.png" alt="Hushh Wallet UI">
+        <span class="frame-badge">Case Study ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════ REVERSE MARQUEE ════════════════════ -->
+  <div class="marquee-band reverse" aria-hidden="true">
+    <div class="marquee-track">
+      <span>AVAILABLE FOR INTERNSHIPS</span><i>✦</i>
+      <span class="outline">LET'S COLLABORATE</span><i>✦</i>
+      <span>PORTFOLIO 2026</span><i>✦</i>
+      <span class="outline">DEVANGI YADAV</span><i>✦</i>
+      <span>AVAILABLE FOR INTERNSHIPS</span><i>✦</i>
+      <span class="outline">LET'S COLLABORATE</span><i>✦</i>
+      <span>PORTFOLIO 2026</span><i>✦</i>
+      <span class="outline">DEVANGI YADAV</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ════════════════════ CONTACT ══════════════════ -->
+  <section class="end" id="contact">
+    <p class="big">Let's design something useful.</p>
+    <div class="contact-links">
+      <div class="contact-row" style="--d:.15s">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2" />
+          <polyline points="2,4 12,13 22,4" />
+        </svg>
+        <a href="mailto:devangidiva045@gmail.com">devangidiva045@gmail.com</a>
+      </div>
+      <div class="contact-row" style="--d:.28s">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+          <rect x="2" y="9" width="4" height="12" />
+          <circle cx="4" cy="4" r="2" />
+        </svg>
+        <a href="https://www.linkedin.com/in/devangi045/" target="_blank" rel="noopener">
+          linkedin.com/in/devangi045
+        </a>
+      </div>
+      <div class="contact-row" style="--d:.41s">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path
+            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+        </svg>
+        <a href="https://github.com/Devdiva0" target="_blank" rel="noopener">github.com/Devdiva0</a>
+      </div>
+      <div class="contact-row" style="--d:.54s">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.37 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16z" />
+        </svg>
+        <a href="tel:+916395739788">+91 63957 39788</a>
+      </div>
+    </div>
+    <a href="#top" class="btn" style="margin-top:2.5rem;align-self:flex-start">
+      <span>↑ Back to top</span>
+    </a>
+  </section>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
